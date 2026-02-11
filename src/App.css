@@ -1,0 +1,130 @@
+/* Import Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&display=swap');
+
+:root {
+  --bg-color: #F2E3BB;      
+  --card-bg: #e2e8f0;        
+  --text-primary: #111827;   
+  --text-secondary: #6b7280; 
+  --accent-color: #1f2937;   
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  place-items: center;
+  justify-content: center;
+  background-color: var(--bg-color);
+  font-family: 'Merriweather', sans-serif;
+  color: var(--text-primary);
+  padding: 1rem; 
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  
+  
+  min-height: 350px; 
+  
+  padding: 3rem;
+  background: var(--card-bg);
+  border-radius: 12px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  box-sizing: border-box;
+  
+  
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin: 0 0 2rem 0;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.5px;
+  text-align: center;
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+  height: 45px;
+}
+
+select {
+  padding: 0 1rem;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: #f3f4f6;
+  color: #374151;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  outline: none;
+  height: 100%;
+}
+
+button {
+  padding: 0 1.5rem;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  border-radius: 6px; 
+  border: none;
+  background-color: var(--accent-color);
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  height: 100%;
+  letter-spacing: 1px;
+}
+
+button:hover {
+  background-color: #000000;
+  transform: translateY(-1px);
+}
+
+
+.quote-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  
+  
+  padding: 1rem 0;
+}
+
+.quote-box p:first-child {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--text-primary);
+  
+  
+  transition: opacity 0.3s ease;
+}
+
+.quote-box p:last-child {
+  margin-top: 1.5rem;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
